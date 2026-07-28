@@ -1,0 +1,33 @@
+{
+  "name": "flasher",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "test": "node --import tsx --test lib/*.test.ts",
+    "postinstall": "node -e \"for (const file of ['pdf.min.mjs','pdf.worker.min.mjs']) require('node:fs').copyFileSync('node_modules/pdfjs-dist/build/'+file, 'public/'+file)\""
+  },
+  "dependencies": {
+    "next": "14.2.35",
+    "openai": "4.104.0",
+    "pdfjs-dist": "^5.3.31",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.3",
+    "@types/react": "^18.3.20",
+    "@types/react-dom": "^18.3.6",
+    "autoprefixer": "^10.4.21",
+    "eslint": "^8.57.1",
+    "eslint-config-next": "14.2.35",
+    "postcss": "^8.5.3",
+    "tailwindcss": "^3.4.17",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3"
+  }
+}
